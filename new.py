@@ -24,6 +24,10 @@ def deposit_money():
 
             amount = int(input("Enter Deposit Amount: "))
 
+            if amount <= 0:
+                print("Deposit amount must be positive\n")
+                return
+
             account[1] = account[1] + amount
 
             print("Money Deposited Successfully")
@@ -44,6 +48,10 @@ def withdraw_money():
         if account[0] == name:
 
             amount = int(input("Enter Withdraw Amount: "))
+
+            if amount <= 0:
+                print("Withdraw amount must be positive\n")
+                return
 
             if amount <= account[1]:
 
